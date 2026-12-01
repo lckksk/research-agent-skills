@@ -1,0 +1,12 @@
+# Copy into the destination project and fill only models available there.
+routine:
+  coder_model: null
+  coder_reasoning: low
+  verifier_model: null
+  verifier_reasoning: high
+critical:
+  coder_model: null
+  coder_reasoning: high
+  verifier_model: null
+  verifier_reasoning: high
+# Independent instances own implementation and scientific verification.

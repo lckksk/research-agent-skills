@@ -1,0 +1,6 @@
+{
+  "skill_count": 4,
+  "frontmatter_checks": "PASS for each SKILL.md using skill-creator quick_validate.py with Python UTF-8 mode",
+  "behavioral_subagent_test": "Not performed in this side conversation",
+  "installation": "Repository content only; global skill configuration unchanged"
+}

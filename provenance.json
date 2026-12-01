@@ -1,0 +1,17 @@
+{
+  "source_repository": "orbitforecast",
+  "source_head": "9929c583e73e1126d37bac1b3287538c7cd2b9cd",
+  "source_documents": [
+    "AGENTS.md",
+    "documents/多智能体协作与验收规范.md",
+    "documents/agents/coder.md",
+    "documents/agents/verifier.md"
+  ],
+  "adaptation": "Condensed reusable principles and project-fillable templates; historical task authorizations stay in the source project.",
+  "source_sha256": {
+    "AGENTS.md": "4e6d365f4297c9e94922529dee4a3e1c0047c96edb276e88833d8bee77894702",
+    "documents/多智能体协作与验收规范.md": "af9e04b62fc4ce1a7b9467ff84656ddc88297c967ab03a422142a69b1f4fb26d",
+    "documents/agents/coder.md": "2579e55e2530bc588bf9e899187c2b4bfed67da49d198c09832871d464d1b303",
+    "documents/agents/verifier.md": "2df85aa45b804f6c8c1e376ac8782fd27108d4dc2f7984a2cf8b369aeb0c2aee"
+  }
+}
