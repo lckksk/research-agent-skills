@@ -1,12 +1,33 @@
-# Copy into the destination project and fill only models available there.
-routine:
-  coder_model: null
+# 项目默认子代理路由。采用时核对宿主可用型号和推理档，主代理型号由用户客户端选择。
+# 模型换代：发布新的 GPT 型号后，对照宿主可用清单与官方型号说明核实同档后继，保留角色分工和推理档。
+# 若项目已授权同档换代且对应关系明确，更新项目唯一路由表并记录旧值、新值与依据。
+# 其余情况（含型号不可用、对应关系不明确、改变推理档或超出资源授权）列出一套推荐映射和取舍，集中询问用户。
+# 更新应用于后续新委派。已启动实例按原约定收尾，历史记录保留当时实际型号。
+LOW-NONCODE:
+  scope: 纯说明、索引和状态整理，不涉及运行或科研、性能、安全判断
+  verification: 主代理自检
+LOW-CODE:
+  scope: 小型代码或行为配置改动
+  coder_model: gpt-6.1-terra
   coder_reasoning: low
-  verifier_model: null
+  verifier_model: gpt-6.1-terra
   verifier_reasoning: high
-critical:
-  coder_model: null
+STANDARD:
+  scope: 输入、接口和验收方式明确的常规实现
+  coder_model: gpt-6.1-terra
+  coder_reasoning: low
+  verifier_model: gpt-6.1-terra
+  verifier_reasoning: high
+HIGH:
+  scope: 复杂集成、进程生命周期、断点恢复、并发与文件锁、训练续接
+  coder_model: gpt-6.2-sol
   coder_reasoning: high
-  verifier_model: null
+  verifier_model: gpt-6.2-sol
   verifier_reasoning: high
-# Independent instances own implementation and scientific verification.
+CRITICAL:
+  scope: 随机积分、关键科研数值或估计器接线
+  coder_model: gpt-6.2-sol
+  coder_reasoning: high
+  verifier_model: gpt-6.2-sol
+  verifier_reasoning: high
+# 后四档由独立实例分别承担实现和核验。
